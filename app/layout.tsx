@@ -4,6 +4,7 @@ import './globals.css'
 import { Header } from './header'
 import { Footer } from './footer'
 import { ThemeProvider } from 'next-themes'
+import { BASE_PATH, WEBSITE_URL } from "@/lib/constants";
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -12,9 +13,9 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.ericmorrow.com"),
+  metadataBase: new URL(`${WEBSITE_URL}/`),
   alternates: {
-    canonical: "/",
+    canonical: `${WEBSITE_URL}/`,
   },
   title: {
     default: "Eric Morrow — Product Designer",
@@ -22,14 +23,14 @@ export const metadata: Metadata = {
   },
   description:
     "Product design, research, facilitation, and strategy for complex problems.",
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: `${BASE_PATH}/favicon.svg` },
   openGraph: {
     type: "website",
     siteName: "Eric Morrow",
     title: "Eric Morrow — Product Designer",
     description:
       "Product design, research, facilitation, and strategy for complex problems.",
-    url: "https://www.ericmorrow.com",
+    url: `${WEBSITE_URL}/`,
   },
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ARTICLES } from "../data";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ export default function WritingPage() {
           const external = !article.local;
 
           return (
-            <a
+            <Link
               className="block rounded-xl px-3 py-3 no-underline transition-colors hover:bg-zinc-100 dark:hover:bg-zinc-900/80"
               href={href}
               key={article.slug}
@@ -36,7 +37,7 @@ export default function WritingPage() {
               <span className="mt-1 block text-sm no-underline text-zinc-500 dark:text-zinc-400">
                 {article.description}
               </span>
-            </a>
+            </Link>
           );
         })}
       </section>

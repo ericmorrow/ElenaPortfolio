@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BASE_PATH } from "@/lib/constants";
 import { EDUCATION, PUBLICATION, WORK_EXPERIENCE } from "../data";
 
 export const metadata: Metadata = {
@@ -13,7 +14,7 @@ export default function AboutPage() {
         <p className="mb-3 text-sm text-zinc-500 dark:text-zinc-400">About</p>
         <img
           className="mb-5 h-16 w-16 rounded-full object-cover"
-          src="/eric-morrow.jpeg"
+          src={`${BASE_PATH}/eric-morrow.jpeg`}
           alt="Eric Morrow"
         />
         <h1 className="text-xl font-medium">People first. Better work follows.</h1>

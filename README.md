@@ -15,8 +15,8 @@ npm run dev
 npm run build
 ```
 
-The static site is written to `out/`. GitHub Actions publishes that directory to GitHub Pages when changes are pushed to `main`.
+The static site is written to `out/`. GitHub Actions publishes that directory to GitHub Pages when changes are pushed to `main`. The project site is available at <https://ericmorrow.github.io/portfolio/>.
 
-The custom domain is configured as `www.ericmorrow.com` in `public/CNAME`. Point the domain's DNS records to GitHub Pages before enabling the deployment.
+The custom domain is intentionally not configured yet. Update its DNS records when you are ready to move it to GitHub Pages.
 
 The site uses the [Nim](https://github.com/ibelick/nim) template with permission from its author.

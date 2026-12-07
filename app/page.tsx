@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
+import Link from "next/link";
 import { Magnetic } from "@/components/ui/magnetic";
 import { AnimatedBackground } from "@/components/ui/animated-background";
 import {
@@ -95,13 +96,13 @@ export default function Personal() {
               <div key={project.id} className="space-y-2">
                 <p className="px-1 text-sm text-zinc-500 dark:text-zinc-400">{project.company}</p>
                 <div className="px-1">
-                  <a
+                  <Link
                     className="group relative inline-block font-[450] text-zinc-900 dark:text-zinc-50"
                     href={project.link}
                   >
                     {project.name}
                     <span className="absolute bottom-0.5 left-0 block h-px w-full max-w-0 bg-zinc-900 transition-all duration-200 group-hover:max-w-full dark:bg-zinc-50" />
-                  </a>
+                  </Link>
                   <p className="text-sm text-zinc-600 dark:text-zinc-400">
                     {project.description}
                   </p>
@@ -110,9 +111,9 @@ export default function Personal() {
             ),
           )}
         </div>
-        <a className="mt-5 inline-block text-sm text-zinc-500 underline" href="/projects/">
+        <Link className="mt-5 inline-block text-sm text-zinc-500 underline" href="/projects/">
           View more projects →
-        </a>
+        </Link>
       </motion.section>
 
       <motion.section variants={VARIANTS_SECTION} transition={TRANSITION_SECTION}>
@@ -137,9 +138,9 @@ export default function Personal() {
             </div>
           ))}
         </div>
-        <a className="mt-5 inline-block text-sm text-zinc-500 underline" href="/about/">
+        <Link className="mt-5 inline-block text-sm text-zinc-500 underline" href="/about/">
           About me →
-        </a>
+        </Link>
       </motion.section>
 
       <motion.section variants={VARIANTS_SECTION} transition={TRANSITION_SECTION}>
@@ -154,7 +155,7 @@ export default function Personal() {
               const external = post.link.startsWith("http");
 
               return (
-                <a
+                <Link
                   key={post.uid}
                   className="-mx-3 rounded-xl px-3 py-3 no-underline"
                   href={post.link}
@@ -166,14 +167,14 @@ export default function Personal() {
                     <h4 className="font-normal dark:text-zinc-100">{post.title}</h4>
                     <p className="text-zinc-500 dark:text-zinc-400">{post.description}</p>
                   </div>
-                </a>
+                </Link>
               );
             })}
           </AnimatedBackground>
         </div>
-        <a className="mt-5 inline-block text-sm text-zinc-500 underline" href="/blog/">
+        <Link className="mt-5 inline-block text-sm text-zinc-500 underline" href="/blog/">
           All articles →
-        </a>
+        </Link>
       </motion.section>
 
       <motion.section variants={VARIANTS_SECTION} transition={TRANSITION_SECTION}>
