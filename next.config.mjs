@@ -6,7 +6,7 @@ const withMDX = createMDX({
 
 export default withMDX({
   output: "export",
-  basePath: process.env.NODE_ENV === "production" ? "/portfolio" : "",
+  basePath: process.env.NODE_ENV === "production" ? "/ElenaPortfolio" : "",
   trailingSlash: true,
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   outputFileTracingRoot: process.cwd(),

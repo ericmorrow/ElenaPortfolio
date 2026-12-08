@@ -3,7 +3,7 @@ import { PROJECTS } from "../data";
 
 export const metadata: Metadata = {
   title: "Selected projects",
-  description: "Selected product design and strategy projects by Eric Morrow.",
+  description: "Selected user research projects by Elena Woiciechowska.",
 };
 
 export default function ProjectsPage() {
@@ -13,8 +13,7 @@ export default function ProjectsPage() {
         <p className="mb-3 text-sm text-zinc-500 dark:text-zinc-400">Selected work</p>
         <h1 className="text-xl font-medium">Projects</h1>
         <p className="mt-4 text-zinc-600 dark:text-zinc-400">
-          A selection of product design, research, and innovation work across enterprise software,
-          healthcare, and nonprofit teams.
+          A selection of user research and customer experience work in B2B software.
         </p>
       </section>
       <section className="space-y-3" aria-label="Project details">
@@ -30,6 +29,15 @@ export default function ProjectsPage() {
               <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
                 {project.description}
               </p>
+              <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+                <strong>Methods:</strong> {project.skills}.
+              </p>
+              <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+                <strong>Outcome:</strong> {project.outcome}
+              </p>
+              <a className="mt-2 inline-block text-sm underline" href={project.sourceUrl} target="_blank" rel="noreferrer">
+                Read the case study
+              </a>
             </div>
           </article>
         ))}

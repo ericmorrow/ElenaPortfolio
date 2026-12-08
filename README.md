@@ -1,6 +1,6 @@
-# Eric Morrow — portfolio
+# Elena Woiciechowska — portfolio
 
-A static portfolio and article archive built with Next.js, with content migrated from the Squarespace export and linked Medium articles.
+A static portfolio built with Next.js, featuring Elena's user research experience and case studies.
 
 ## Local development
 
@@ -15,7 +15,7 @@ npm run dev
 npm run build
 ```
 
-The static site is written to `out/`. GitHub Actions publishes that directory to GitHub Pages when changes are pushed to `main`. The project site is available at <https://ericmorrow.github.io/portfolio/>.
+The static site is written to `out/`. GitHub Actions publishes that directory to GitHub Pages when changes are pushed to `main`. The current project site URL is <https://ericmorrow.github.io/ElenaPortfolio/>. After forking to another GitHub account or changing the repository name, update the URL and base path in `lib/constants.ts` and the base path in `next.config.mjs`.
 
 The custom domain is intentionally not configured yet. Update its DNS records when you are ready to move it to GitHub Pages.
 

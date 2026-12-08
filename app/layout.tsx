@@ -18,18 +18,18 @@ export const metadata: Metadata = {
     canonical: `${WEBSITE_URL}/`,
   },
   title: {
-    default: "Eric Morrow — Product Designer",
-    template: "%s — Eric Morrow",
+    default: "Elena Woiciechowska — User Experience Researcher",
+    template: "%s — Elena Woiciechowska",
   },
   description:
-    "Product design, research, facilitation, and strategy for complex problems.",
+    "User research, facilitation, and customer experience strategy for complex problems.",
   icons: { icon: `${BASE_PATH}/favicon.svg` },
   openGraph: {
     type: "website",
-    siteName: "Eric Morrow",
-    title: "Eric Morrow — Product Designer",
+    siteName: "Elena Woiciechowska",
+    title: "Elena Woiciechowska — User Experience Researcher",
     description:
-      "Product design, research, facilitation, and strategy for complex problems.",
+      "User research, facilitation, and customer experience strategy for complex problems.",
     url: `${WEBSITE_URL}/`,
   },
 };

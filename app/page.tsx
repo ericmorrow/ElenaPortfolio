@@ -3,9 +3,7 @@
 import { motion } from "motion/react";
 import Link from "next/link";
 import { Magnetic } from "@/components/ui/magnetic";
-import { AnimatedBackground } from "@/components/ui/animated-background";
 import {
-  BLOG_POSTS,
   PROJECTS,
   SOCIAL_LINKS,
   WORK_EXPERIENCE,
@@ -76,10 +74,10 @@ export default function Personal() {
       <motion.section variants={VARIANTS_SECTION} transition={TRANSITION_SECTION}>
         <div className="flex-1">
           <p className="text-zinc-900 dark:text-zinc-100">
-            AI-native product designer at Cisco who collaborates directly with product owners and
-            developers inside the codebase using AI-enabled development tools. By uniting design,
-            research, and strategy, I build agentic interfaces that translate complex financial data
-            into useful and actionable views for C-suite leaders.
+            I’m a senior user experience researcher specializing in B2B SaaS and complex technical
+            domains, including AI, search, and databases. I use mixed-methods research and
+            facilitated workshops to turn user insights into product and customer experience
+            strategies.
           </p>
         </div>
       </motion.section>
@@ -91,7 +89,7 @@ export default function Personal() {
       >
         <h3 className="mb-5 text-lg font-medium">Selected Projects</h3>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-          {PROJECTS.filter((project) => project.id === "cisco" || project.id === "endpoint").map(
+          {PROJECTS.map(
             (project) => (
               <div key={project.id} className="space-y-2">
                 <p className="px-1 text-sm text-zinc-500 dark:text-zinc-400">{project.company}</p>
@@ -140,40 +138,6 @@ export default function Personal() {
         </div>
         <Link className="mt-5 inline-block text-sm text-zinc-500 underline" href="/about/">
           About me →
-        </Link>
-      </motion.section>
-
-      <motion.section variants={VARIANTS_SECTION} transition={TRANSITION_SECTION}>
-        <h3 className="mb-3 text-lg font-medium">Blog</h3>
-        <div className="flex flex-col space-y-0">
-          <AnimatedBackground
-            enableHover
-            className="h-full w-full rounded-lg bg-zinc-100 dark:bg-zinc-900/80"
-            transition={{ type: "spring", bounce: 0, duration: 0.2 }}
-          >
-            {BLOG_POSTS.map((post) => {
-              const external = post.link.startsWith("http");
-
-              return (
-                <Link
-                  key={post.uid}
-                  className="-mx-3 rounded-xl px-3 py-3 no-underline"
-                  href={post.link}
-                  target={external ? "_blank" : undefined}
-                  rel={external ? "noreferrer" : undefined}
-                  data-id={post.uid}
-                >
-                  <div className="flex flex-col space-y-1">
-                    <h4 className="font-normal dark:text-zinc-100">{post.title}</h4>
-                    <p className="text-zinc-500 dark:text-zinc-400">{post.description}</p>
-                  </div>
-                </Link>
-              );
-            })}
-          </AnimatedBackground>
-        </div>
-        <Link className="mt-5 inline-block text-sm text-zinc-500 underline" href="/blog/">
-          All articles →
         </Link>
       </motion.section>
 
